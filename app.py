@@ -63,9 +63,12 @@ if not snapshot:
     st.caption('No charts are shown without real observations; the application never invents values.')
     st.stop()
 
-last_success=snapshot.get('last_successful_refresh_utc','Unknown')
-try: last_success=datetime.fromisoformat(last_success.replace('Z','+00:00')).strftime('%d %b %Y, %H:%M UTC')
-except ValueError: pass
+last_success=snapshot.get('last_successful_refresh_utc') or 'Unavailable (using previously verified snapshot)'
+if last_success != 'Unavailable (using previously verified snapshot)':
+    try:
+        last_success=datetime.fromisoformat(last_success.replace('Z','+00:00')).strftime('%d %b %Y, %H:%M UTC')
+    except (ValueError,TypeError):
+        pass
 st.caption(f'**Last successful retrieval:** {last_success}  •  **Retrieval status:** {st.session_state.data_status}  •  **Latest observation dates appear on each KPI.**')
 if snapshot.get('fetch_errors'):
     with st.expander('Indicator retrieval diagnostics'):
