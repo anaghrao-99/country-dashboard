@@ -59,21 +59,42 @@ def retrieve(code,session=None):
     }
 
 def refresh(session=None,now=None):
-    # Only write snapshot if ALL eight indicators succeed.
+    # Fetch sources independently. An outage in one World Bank indicator must
+    # not hide other official observations or erase the last verified snapshot.
+    previous={}
+    if SNAPSHOT.exists():
+        try:
+            previous=json.loads(SNAPSHOT.read_text(encoding='utf-8')).get('series',{})
+        except (ValueError,OSError):
+            previous={}
     series={}
+    errors={}
+    updated=[]
     for indicator in INDICATORS:
-        series[indicator.code]=retrieve(indicator.code,session=session)
+        code=indicator.code
+        try:
+            series[code]=retrieve(code,session=session)
+            updated.append(code)
+        except Exception as exc:
+            errors[code]=f'{type(exc).__name__}: {exc}'
+            if code in previous:
+                series[code]=previous[code]
+    if not series:
+        raise SourceError('All eight source requests failed, and no saved verified observations exist. '
+                          + '; '.join(f'{k}: {v}' for k,v in errors.items()))
     stamp=(now or datetime.now(timezone.utc)).isoformat()
-    snapshot={'country':'India','iso3':'IND','last_successful_refresh_utc':stamp,
-              'series':series,'verification_passed':len(series),
-              'source':'World Bank WDI API','note':'Published observations are annual, not real-time.'}
+    snapshot={'country':'India','iso3':'IND','last_successful_refresh_utc':stamp if updated else None,
+              'series':series,'verification_passed':len(updated),'updated_indicators':updated,
+              'fetch_errors':errors,'source':'World Bank WDI API',
+              'note':'Published observations are annual, not real-time; cached series may be older.'}
     DATA_DIR.mkdir(parents=True,exist_ok=True)
     with tempfile.NamedTemporaryFile('w',encoding='utf-8',dir=DATA_DIR,delete=False) as f:
         json.dump(snapshot,f,indent=2)
         temp_path=f.name
     os.replace(temp_path,SNAPSHOT)
     with LOG.open('a',encoding='utf-8') as f:
-        f.write(json.dumps({'refresh_utc':stamp,'status':'SUCCESS','indicators':len(series),
+        f.write(json.dumps({'refresh_utc':stamp,'status':'SUCCESS' if not errors else 'PARTIAL',
+                            'fetched':len(updated),'available':len(series),'errors':errors,
                             'latest_years':{code:s['latest_observation_year'] for code,s in series.items()}})+'\n')
     return snapshot
 
@@ -94,7 +115,7 @@ if __name__=='__main__':
             print('PASS: all eight saved observations match World Bank source')
         else:
             result=refresh()
-            print('SUCCESS: '+result['last_successful_refresh_utc']+'; indicators verified: '+str(result['verification_passed']))
+            print('REFRESH: '+str(result['last_successful_refresh_utc'])+'; freshly fetched: '+str(result['verification_passed'])+'; available: '+str(len(result['series'])))
             print('Latest observation years: '+str({x:y['latest_observation_year'] for x,y in result['series'].items()}))
     except Exception as exc:
         print(f'FAILED: {type(exc).__name__}: {exc}',flush=True)
