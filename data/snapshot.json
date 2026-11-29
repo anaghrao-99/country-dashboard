@@ -1,0 +1,961 @@
+{
+  "country": "India",
+  "iso3": "IND",
+  "last_successful_refresh_utc": "2026-11-29T05:07:54.864817+00:00",
+  "series": {
+    "NY.GDP.MKTP.KD.ZG": {
+      "observations": [
+        {
+          "year": 2000,
+          "value": 3.84099115686554
+        },
+        {
+          "year": 2001,
+          "value": 4.82396626397303
+        },
+        {
+          "year": 2002,
+          "value": 3.80397532120038
+        },
+        {
+          "year": 2003,
+          "value": 7.86038147545045
+        },
+        {
+          "year": 2004,
+          "value": 7.92293661307978
+        },
+        {
+          "year": 2005,
+          "value": 7.92343062131789
+        },
+        {
+          "year": 2006,
+          "value": 8.06073257305057
+        },
+        {
+          "year": 2007,
+          "value": 7.66081506510766
+        },
+        {
+          "year": 2008,
+          "value": 3.08669805950082
+        },
+        {
+          "year": 2009,
+          "value": 7.8618888330338
+        },
+        {
+          "year": 2010,
+          "value": 8.49758470165625
+        },
+        {
+          "year": 2011,
+          "value": 5.24131620024293
+        },
+        {
+          "year": 2012,
+          "value": 5.45638755164772
+        },
+        {
+          "year": 2013,
+          "value": 6.38610640091713
+        },
+        {
+          "year": 2014,
+          "value": 7.41022760516977
+        },
+        {
+          "year": 2015,
+          "value": 7.99625378567987
+        },
+        {
+          "year": 2016,
+          "value": 8.25630550176662
+        },
+        {
+          "year": 2017,
+          "value": 6.79538341902422
+        },
+        {
+          "year": 2018,
+          "value": 6.45385134495295
+        },
+        {
+          "year": 2019,
+          "value": 3.87143694070524
+        },
+        {
+          "year": 2020,
+          "value": -5.77772470687303
+        },
+        {
+          "year": 2021,
+          "value": 9.68959249191741
+        },
+        {
+          "year": 2022,
+          "value": 7.6093649776932
+        },
+        {
+          "year": 2023,
+          "value": 7.210224629335
+        },
+        {
+          "year": 2024,
+          "value": 7.09927893176518
+        },
+        {
+          "year": 2025,
+          "value": 7.56666179284244
+        }
+      ],
+      "latest_observation_year": 2025,
+      "source": "World Bank World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IN",
+      "api_url": "https://api.worldbank.org/v2/country/IND/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=500&date=2000:2100",
+      "frequency": "Annual",
+      "verification": {
+        "year": 2025,
+        "api_value": 7.56666179284244,
+        "stored_value": 7.56666179284244,
+        "status": "PASS"
+      }
+    },
+    "NV.IND.TOTL.KD.ZG": {
+      "observations": [
+        {
+          "year": 2000,
+          "value": 5.7973479347413
+        },
+        {
+          "year": 2001,
+          "value": 2.57105967034425
+        },
+        {
+          "year": 2002,
+          "value": 7.27505328880407
+        },
+        {
+          "year": 2003,
+          "value": 7.07671851855697
+        },
+        {
+          "year": 2004,
+          "value": 9.74627719906628
+        },
+        {
+          "year": 2005,
+          "value": 9.57328712923643
+        },
+        {
+          "year": 2006,
+          "value": 13.2408335890856
+        },
+        {
+          "year": 2007,
+          "value": 8.02387048969157
+        },
+        {
+          "year": 2008,
+          "value": 3.99922668986284
+        },
+        {
+          "year": 2009,
+          "value": 8.84457510357224
+        },
+        {
+          "year": 2010,
+          "value": 7.89698022781016
+        },
+        {
+          "year": 2011,
+          "value": 3.62645039278908
+        },
+        {
+          "year": 2012,
+          "value": 3.26918054295555
+        },
+        {
+          "year": 2013,
+          "value": 3.78589190415171
+        },
+        {
+          "year": 2014,
+          "value": 7.00063348822036
+        },
+        {
+          "year": 2015,
+          "value": 9.57734616515968
+        },
+        {
+          "year": 2016,
+          "value": 7.72008397937236
+        },
+        {
+          "year": 2017,
+          "value": 5.86054231683939
+        },
+        {
+          "year": 2018,
+          "value": 5.31641149235762
+        },
+        {
+          "year": 2019,
+          "value": -1.4000327418926
+        },
+        {
+          "year": 2020,
+          "value": -0.439885549594095
+        },
+        {
+          "year": 2021,
+          "value": 12.2441236299531
+        },
+        {
+          "year": 2022,
+          "value": 2.48450020392595
+        },
+        {
+          "year": 2023,
+          "value": 10.8647089302265
+        },
+        {
+          "year": 2024,
+          "value": 8.26921114310797
+        },
+        {
+          "year": 2025,
+          "value": 8.77781858936414
+        }
+      ],
+      "latest_observation_year": 2025,
+      "source": "World Bank World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/NV.IND.TOTL.KD.ZG?locations=IN",
+      "api_url": "https://api.worldbank.org/v2/country/IND/indicator/NV.IND.TOTL.KD.ZG?format=json&per_page=500&date=2000:2100",
+      "frequency": "Annual",
+      "verification": {
+        "year": 2025,
+        "api_value": 8.77781858936414,
+        "stored_value": 8.77781858936414,
+        "status": "PASS"
+      }
+    },
+    "NV.IND.MANF.KD.ZG": {
+      "observations": [
+        {
+          "year": 2000,
+          "value": 7.29909784901113
+        },
+        {
+          "year": 2001,
+          "value": 2.27032519378486
+        },
+        {
+          "year": 2002,
+          "value": 6.86676360765024
+        },
+        {
+          "year": 2003,
+          "value": 6.33661032255091
+        },
+        {
+          "year": 2004,
+          "value": 7.38325331065973
+        },
+        {
+          "year": 2005,
+          "value": 9.34908869114692
+        },
+        {
+          "year": 2006,
+          "value": 17.7877923179772
+        },
+        {
+          "year": 2007,
+          "value": 6.98058873129321
+        },
+        {
+          "year": 2008,
+          "value": 4.66361548239502
+        },
+        {
+          "year": 2009,
+          "value": 10.9676297788235
+        },
+        {
+          "year": 2010,
+          "value": 7.69510646435864
+        },
+        {
+          "year": 2011,
+          "value": 3.12505623900019
+        },
+        {
+          "year": 2012,
+          "value": 5.45308330686353
+        },
+        {
+          "year": 2013,
+          "value": 4.96584743956596
+        },
+        {
+          "year": 2014,
+          "value": 7.89566976629774
+        },
+        {
+          "year": 2015,
+          "value": 13.0593935813959
+        },
+        {
+          "year": 2016,
+          "value": 7.9268214208404
+        },
+        {
+          "year": 2017,
+          "value": 7.52706360291219
+        },
+        {
+          "year": 2018,
+          "value": 5.41155688503716
+        },
+        {
+          "year": 2019,
+          "value": -2.97496294208385
+        },
+        {
+          "year": 2020,
+          "value": 3.07361099351033
+        },
+        {
+          "year": 2021,
+          "value": 9.95521967174959
+        },
+        {
+          "year": 2022,
+          "value": -1.74419656345441
+        },
+        {
+          "year": 2023,
+          "value": 12.7070256487047
+        },
+        {
+          "year": 2024,
+          "value": 9.28903365598556
+        },
+        {
+          "year": 2025,
+          "value": 11.5318729245421
+        }
+      ],
+      "latest_observation_year": 2025,
+      "source": "World Bank World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/NV.IND.MANF.KD.ZG?locations=IN",
+      "api_url": "https://api.worldbank.org/v2/country/IND/indicator/NV.IND.MANF.KD.ZG?format=json&per_page=500&date=2000:2100",
+      "frequency": "Annual",
+      "verification": {
+        "year": 2025,
+        "api_value": 11.5318729245421,
+        "stored_value": 11.5318729245421,
+        "status": "PASS"
+      }
+    },
+    "FP.CPI.TOTL.ZG": {
+      "observations": [
+        {
+          "year": 2000,
+          "value": 4.0094359104519
+        },
+        {
+          "year": 2001,
+          "value": 3.77929312235637
+        },
+        {
+          "year": 2002,
+          "value": 4.29715203929561
+        },
+        {
+          "year": 2003,
+          "value": 3.80585899528852
+        },
+        {
+          "year": 2004,
+          "value": 3.76725173477517
+        },
+        {
+          "year": 2005,
+          "value": 4.24634362031923
+        },
+        {
+          "year": 2006,
+          "value": 5.79652337561633
+        },
+        {
+          "year": 2007,
+          "value": 6.37288135593231
+        },
+        {
+          "year": 2008,
+          "value": 8.34926704907574
+        },
+        {
+          "year": 2009,
+          "value": 10.8823529411764
+        },
+        {
+          "year": 2010,
+          "value": 11.9893899204244
+        },
+        {
+          "year": 2011,
+          "value": 8.9117933648336
+        },
+        {
+          "year": 2012,
+          "value": 9.47899691419792
+        },
+        {
+          "year": 2013,
+          "value": 10.0178784746104
+        },
+        {
+          "year": 2014,
+          "value": 6.66565671867899
+        },
+        {
+          "year": 2015,
+          "value": 4.90697344127249
+        },
+        {
+          "year": 2016,
+          "value": 4.94821634062134
+        },
+        {
+          "year": 2017,
+          "value": 3.32817337461304
+        },
+        {
+          "year": 2018,
+          "value": 3.93882646691642
+        },
+        {
+          "year": 2019,
+          "value": 3.72950573539123
+        },
+        {
+          "year": 2020,
+          "value": 6.62343677628529
+        },
+        {
+          "year": 2021,
+          "value": 5.13140747176363
+        },
+        {
+          "year": 2022,
+          "value": 6.69903414079857
+        },
+        {
+          "year": 2023,
+          "value": 5.64914318907925
+        },
+        {
+          "year": 2024,
+          "value": 4.9530355097366
+        },
+        {
+          "year": 2025,
+          "value": 2.39884954182294
+        }
+      ],
+      "latest_observation_year": 2025,
+      "source": "World Bank World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IN",
+      "api_url": "https://api.worldbank.org/v2/country/IND/indicator/FP.CPI.TOTL.ZG?format=json&per_page=500&date=2000:2100",
+      "frequency": "Annual",
+      "verification": {
+        "year": 2025,
+        "api_value": 2.39884954182294,
+        "stored_value": 2.39884954182294,
+        "status": "PASS"
+      }
+    },
+    "FR.INR.LEND": {
+      "observations": [
+        {
+          "year": 2000,
+          "value": 12.2916666666667
+        },
+        {
+          "year": 2001,
+          "value": 12.0833333333333
+        },
+        {
+          "year": 2002,
+          "value": 11.9166666666667
+        },
+        {
+          "year": 2003,
+          "value": 11.4583333333333
+        },
+        {
+          "year": 2004,
+          "value": 10.9166666666667
+        },
+        {
+          "year": 2005,
+          "value": 10.75
+        },
+        {
+          "year": 2006,
+          "value": 11.1875
+        },
+        {
+          "year": 2007,
+          "value": 13.0208333333333
+        },
+        {
+          "year": 2008,
+          "value": 13.3125
+        },
+        {
+          "year": 2009,
+          "value": 12.1875
+        },
+        {
+          "year": 2010,
+          "value": 8.33335
+        },
+        {
+          "year": 2011,
+          "value": 10.1666666666667
+        },
+        {
+          "year": 2012,
+          "value": 10.6041666666667
+        },
+        {
+          "year": 2013,
+          "value": 10.2916666666667
+        },
+        {
+          "year": 2014,
+          "value": 10.25
+        },
+        {
+          "year": 2015,
+          "value": 10.0083333333333
+        },
+        {
+          "year": 2016,
+          "value": 9.6725
+        },
+        {
+          "year": 2017,
+          "value": 9.50833333333333
+        },
+        {
+          "year": 2018,
+          "value": 9.45416666666667
+        },
+        {
+          "year": 2019,
+          "value": 9.46625
+        },
+        {
+          "year": 2020,
+          "value": 9.15
+        },
+        {
+          "year": 2021,
+          "value": 8.69833333333333
+        },
+        {
+          "year": 2022,
+          "value": 8.56714285714286
+        }
+      ],
+      "latest_observation_year": 2022,
+      "source": "World Bank World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/FR.INR.LEND?locations=IN",
+      "api_url": "https://api.worldbank.org/v2/country/IND/indicator/FR.INR.LEND?format=json&per_page=500&date=2000:2100",
+      "frequency": "Annual",
+      "verification": {
+        "year": 2022,
+        "api_value": 8.56714285714286,
+        "stored_value": 8.56714285714286,
+        "status": "PASS"
+      }
+    },
+    "PA.NUS.FCRF": {
+      "observations": [
+        {
+          "year": 2000,
+          "value": 44.941605
+        },
+        {
+          "year": 2001,
+          "value": 47.1864141666666
+        },
+        {
+          "year": 2002,
+          "value": 48.6103191666666
+        },
+        {
+          "year": 2003,
+          "value": 46.5832841666666
+        },
+        {
+          "year": 2004,
+          "value": 45.3164666666666
+        },
+        {
+          "year": 2005,
+          "value": 44.099975
+        },
+        {
+          "year": 2006,
+          "value": 45.3070083333333
+        },
+        {
+          "year": 2007,
+          "value": 41.3485333333333
+        },
+        {
+          "year": 2008,
+          "value": 43.5051833333333
+        },
+        {
+          "year": 2009,
+          "value": 48.4052666666666
+        },
+        {
+          "year": 2010,
+          "value": 45.7258121212121
+        },
+        {
+          "year": 2011,
+          "value": 46.6704666666666
+        },
+        {
+          "year": 2012,
+          "value": 53.4372333333333
+        },
+        {
+          "year": 2013,
+          "value": 58.5978454166666
+        },
+        {
+          "year": 2014,
+          "value": 61.0295144607843
+        },
+        {
+          "year": 2015,
+          "value": 64.1519444632786
+        },
+        {
+          "year": 2016,
+          "value": 67.1953128073893
+        },
+        {
+          "year": 2017,
+          "value": 65.1215686450659
+        },
+        {
+          "year": 2018,
+          "value": 68.3894670935421
+        },
+        {
+          "year": 2019,
+          "value": 70.420340535955
+        },
+        {
+          "year": 2020,
+          "value": 74.0995668836052
+        },
+        {
+          "year": 2021,
+          "value": 73.9180128154351
+        },
+        {
+          "year": 2022,
+          "value": 78.6044905829915
+        },
+        {
+          "year": 2023,
+          "value": 82.5992764460784
+        },
+        {
+          "year": 2024,
+          "value": 83.669281580941
+        },
+        {
+          "year": 2025,
+          "value": 87.1584483507393
+        }
+      ],
+      "latest_observation_year": 2025,
+      "source": "World Bank World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=IN",
+      "api_url": "https://api.worldbank.org/v2/country/IND/indicator/PA.NUS.FCRF?format=json&per_page=500&date=2000:2100",
+      "frequency": "Annual",
+      "verification": {
+        "year": 2025,
+        "api_value": 87.1584483507393,
+        "stored_value": 87.1584483507393,
+        "status": "PASS"
+      }
+    },
+    "FI.RES.TOTL.CD": {
+      "observations": [
+        {
+          "year": 2000,
+          "value": 41059061574.6632
+        },
+        {
+          "year": 2001,
+          "value": 49050841138.7213
+        },
+        {
+          "year": 2002,
+          "value": 71607865093.6968
+        },
+        {
+          "year": 2003,
+          "value": 103737208055.967
+        },
+        {
+          "year": 2004,
+          "value": 131631143125.844
+        },
+        {
+          "year": 2005,
+          "value": 137824828256.285
+        },
+        {
+          "year": 2006,
+          "value": 178049790065.97
+        },
+        {
+          "year": 2007,
+          "value": 276578100117.407
+        },
+        {
+          "year": 2008,
+          "value": 257422725614.879
+        },
+        {
+          "year": 2009,
+          "value": 284682887897.586
+        },
+        {
+          "year": 2010,
+          "value": 300480168786.345
+        },
+        {
+          "year": 2011,
+          "value": 298739463090.872
+        },
+        {
+          "year": 2012,
+          "value": 300425517446.546
+        },
+        {
+          "year": 2013,
+          "value": 298092478740.58
+        },
+        {
+          "year": 2014,
+          "value": 325081035127.89
+        },
+        {
+          "year": 2015,
+          "value": 353319061013.224
+        },
+        {
+          "year": 2016,
+          "value": 361694321972.035
+        },
+        {
+          "year": 2017,
+          "value": 412613792019.923
+        },
+        {
+          "year": 2018,
+          "value": 399167159226.681
+        },
+        {
+          "year": 2019,
+          "value": 463469902152.507
+        },
+        {
+          "year": 2020,
+          "value": 590227359928.896
+        },
+        {
+          "year": 2021,
+          "value": 638484779930.835
+        },
+        {
+          "year": 2022,
+          "value": 567298153917.14
+        },
+        {
+          "year": 2023,
+          "value": 627792750126.715
+        },
+        {
+          "year": 2024,
+          "value": 643042560625.54
+        },
+        {
+          "year": 2025,
+          "value": 700073798240.701
+        }
+      ],
+      "latest_observation_year": 2025,
+      "source": "World Bank World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=IN",
+      "api_url": "https://api.worldbank.org/v2/country/IND/indicator/FI.RES.TOTL.CD?format=json&per_page=500&date=2000:2100",
+      "frequency": "Annual",
+      "verification": {
+        "year": 2025,
+        "api_value": 700073798240.701,
+        "stored_value": 700073798240.701,
+        "status": "PASS"
+      }
+    },
+    "BN.CAB.XOKA.GD.ZS": {
+      "observations": [
+        {
+          "year": 2000,
+          "value": -0.982342580017137
+        },
+        {
+          "year": 2001,
+          "value": 0.290495460210206
+        },
+        {
+          "year": 2002,
+          "value": 1.37093793900847
+        },
+        {
+          "year": 2003,
+          "value": 1.44355773291234
+        },
+        {
+          "year": 2004,
+          "value": 0.110018010197154
+        },
+        {
+          "year": 2005,
+          "value": -1.25350400207393
+        },
+        {
+          "year": 2006,
+          "value": -0.988988302952292
+        },
+        {
+          "year": 2007,
+          "value": -0.663717648772608
+        },
+        {
+          "year": 2008,
+          "value": -2.58337749259837
+        },
+        {
+          "year": 2009,
+          "value": -1.95146209111801
+        },
+        {
+          "year": 2010,
+          "value": -3.25348368945179
+        },
+        {
+          "year": 2011,
+          "value": -3.42928468606061
+        },
+        {
+          "year": 2012,
+          "value": -5.00488971805303
+        },
+        {
+          "year": 2013,
+          "value": -2.64566711733892
+        },
+        {
+          "year": 2014,
+          "value": -1.33950896483452
+        },
+        {
+          "year": 2015,
+          "value": -1.06754907167964
+        },
+        {
+          "year": 2016,
+          "value": -0.527880606037518
+        },
+        {
+          "year": 2017,
+          "value": -1.43948820320988
+        },
+        {
+          "year": 2018,
+          "value": -2.42697545810527
+        },
+        {
+          "year": 2019,
+          "value": -1.04961203910072
+        },
+        {
+          "year": 2020,
+          "value": 1.22362111042791
+        },
+        {
+          "year": 2021,
+          "value": -1.05524166809383
+        },
+        {
+          "year": 2022,
+          "value": -2.43238270956779
+        },
+        {
+          "year": 2023,
+          "value": -0.912777939495826
+        },
+        {
+          "year": 2024,
+          "value": -0.851289719084461
+        },
+        {
+          "year": 2025,
+          "value": -0.511308076227287
+        }
+      ],
+      "latest_observation_year": 2025,
+      "source": "World Bank World Development Indicators",
+      "source_url": "https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS?locations=IN",
+      "api_url": "https://api.worldbank.org/v2/country/IND/indicator/BN.CAB.XOKA.GD.ZS?format=json&per_page=500&date=2000:2100",
+      "frequency": "Annual",
+      "verification": {
+        "year": 2025,
+        "api_value": -0.511308076227287,
+        "stored_value": -0.511308076227287,
+        "status": "PASS"
+      }
+    }
+  },
+  "verification_passed": 8,
+  "updated_indicators": [
+    "NY.GDP.MKTP.KD.ZG",
+    "NV.IND.TOTL.KD.ZG",
+    "NV.IND.MANF.KD.ZG",
+    "FP.CPI.TOTL.ZG",
+    "FR.INR.LEND",
+    "PA.NUS.FCRF",
+    "FI.RES.TOTL.CD",
+    "BN.CAB.XOKA.GD.ZS"
+  ],
+  "fetch_errors": {},
+  "source": "World Bank WDI API",
+  "note": "Published observations are annual, not real-time; cached series may be older."
+}
