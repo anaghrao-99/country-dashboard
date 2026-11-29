@@ -33,5 +33,6 @@ jobs:
           git add data/snapshot.json data/refresh_log.jsonl
           if ! git diff --staged --quiet; then
             git commit -m "Update verified India macroeconomic observations"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
