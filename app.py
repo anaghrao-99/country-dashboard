@@ -58,14 +58,19 @@ with st.container():
 
 snapshot=st.session_state.snapshot
 if not snapshot:
-    st.error('No verified dataset is available. This app does not use invented data. Run `python refresh.py` once from a network-enabled environment, or check World Bank API access.')
-    st.code('python refresh.py')
+    st.error('The World Bank API could not be reached, and no verified snapshot has been saved in GitHub yet.')
+    st.markdown('Open **GitHub → Actions → Refresh official India indicators → Run workflow**, then reload this page after the successful run. The refresh job commits data/snapshot.json.')
+    st.caption('No charts are shown without real observations; the application never invents values.')
     st.stop()
 
 last_success=snapshot.get('last_successful_refresh_utc','Unknown')
 try: last_success=datetime.fromisoformat(last_success.replace('Z','+00:00')).strftime('%d %b %Y, %H:%M UTC')
 except ValueError: pass
 st.caption(f'**Last successful retrieval:** {last_success}  •  **Retrieval status:** {st.session_state.data_status}  •  **Latest observation dates appear on each KPI.**')
+if snapshot.get('fetch_errors'):
+    with st.expander('Indicator retrieval diagnostics'):
+        for code,message in snapshot['fetch_errors'].items():
+            st.write(f'{BY_CODE[code].title if code in BY_CODE else code}: {message}')
 
 category=st.segmented_control('Explore indicators',options=CATEGORIES,default='Growth',selection_mode='single')
 if category is None: category='Growth'
