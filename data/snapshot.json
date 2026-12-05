@@ -1,7 +1,7 @@
 {
   "country": "India",
   "iso3": "IND",
-  "last_successful_refresh_utc": "2026-12-04T05:17:06.484593+00:00",
+  "last_successful_refresh_utc": "2026-12-05T13:22:08.677359+00:00",
   "series": {
     "NY.GDP.MKTP.KD.ZG": {
       "observations": [
@@ -944,19 +944,18 @@
       }
     }
   },
-  "verification_passed": 4,
+  "verification_passed": 8,
   "updated_indicators": [
     "NY.GDP.MKTP.KD.ZG",
+    "NV.IND.TOTL.KD.ZG",
+    "NV.IND.MANF.KD.ZG",
     "FP.CPI.TOTL.ZG",
+    "FR.INR.LEND",
+    "PA.NUS.FCRF",
     "FI.RES.TOTL.CD",
     "BN.CAB.XOKA.GD.ZS"
   ],
-  "fetch_errors": {
-    "NV.IND.TOTL.KD.ZG": "ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)",
-    "NV.IND.MANF.KD.ZG": "ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)",
-    "FR.INR.LEND": "ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)",
-    "PA.NUS.FCRF": "ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)"
-  },
+  "fetch_errors": {},
   "source": "World Bank WDI API",
   "note": "Published observations are annual, not real-time; cached series may be older."
 }
