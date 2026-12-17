@@ -1,7 +1,7 @@
 {
   "country": "India",
   "iso3": "IND",
-  "last_successful_refresh_utc": "2026-12-16T15:25:30.774770+00:00",
+  "last_successful_refresh_utc": "2026-12-17T11:02:12.644203+00:00",
   "series": {
     "NY.GDP.MKTP.KD.ZG": {
       "observations": [
@@ -95,19 +95,19 @@
         },
         {
           "year": 2022,
-          "value": 7.6093649776932
+          "value": 7.85399867475213
         },
         {
           "year": 2023,
-          "value": 7.210224629335
+          "value": 7.32458491438675
         },
         {
           "year": 2024,
-          "value": 7.09927893176518
+          "value": 7.19386279098725
         },
         {
           "year": 2025,
-          "value": 7.56666179284244
+          "value": 7.81882437165595
         }
       ],
       "latest_observation_year": 2025,
@@ -117,8 +117,8 @@
       "frequency": "Annual",
       "verification": {
         "year": 2025,
-        "api_value": 7.56666179284244,
-        "stored_value": 7.56666179284244,
+        "api_value": 7.81882437165595,
+        "stored_value": 7.81882437165595,
         "status": "PASS"
       }
     },
@@ -944,18 +944,19 @@
       }
     }
   },
-  "verification_passed": 8,
+  "verification_passed": 2,
   "updated_indicators": [
     "NY.GDP.MKTP.KD.ZG",
-    "NV.IND.TOTL.KD.ZG",
-    "NV.IND.MANF.KD.ZG",
-    "FP.CPI.TOTL.ZG",
-    "FR.INR.LEND",
-    "PA.NUS.FCRF",
-    "FI.RES.TOTL.CD",
-    "BN.CAB.XOKA.GD.ZS"
+    "FP.CPI.TOTL.ZG"
   ],
-  "fetch_errors": {},
+  "fetch_errors": {
+    "NV.IND.TOTL.KD.ZG": "ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)",
+    "NV.IND.MANF.KD.ZG": "ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)",
+    "FR.INR.LEND": "ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)",
+    "PA.NUS.FCRF": "ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)",
+    "FI.RES.TOTL.CD": "ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)",
+    "BN.CAB.XOKA.GD.ZS": "ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)"
+  },
   "source": "World Bank WDI API",
   "note": "Published observations are annual, not real-time; cached series may be older."
 }
